@@ -1,0 +1,7 @@
+[
+  {"name": "DMIT LAX Pro TINY", "provider": "DMIT", "ip": "1.2.3.4", "region": "洛杉矶",
+   "plan": "Pro TINY", "price": 11.9, "currency": "USD", "billing_cycle": "monthly",
+   "expiry_date": "2027-01-23", "renew_url": "https://www.dmit.io/", "note": "三网 CN2 GIA", "tags": ["主力"]},
+  {"name": "搬瓦工年付", "provider": "BandwagonHost", "region": "洛杉矶", "plan": "40G",
+   "price": 49.99, "currency": "USD", "billing_cycle": "yearly", "expiry_date": "2027-11-28", "note": ""}
+]
